@@ -11,7 +11,7 @@ from datetime import datetime
 import threading
 
 # ============================================================
-#  BOT CONFIGURATIONS – 5 BOTS
+#  BOT CONFIGURATIONS â€“ 5 BOTS
 # ============================================================
 GLOBAL_ADMIN = 6258211515   # This admin ID is added to every bot
 
